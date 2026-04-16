@@ -4,6 +4,7 @@ const authController = require('../controllers/auth.controller');
 
 const router = express.Router();
 
+
 // POST /api/v1/auth/login
 router.post('/login', asyncHandler(authController.login));
 

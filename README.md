@@ -7,6 +7,7 @@ npm install
 cp .env.example .env
 ```
 
+
 Update `.env` with your MongoDB connection string and a strong `JWT_SECRET`.
 
 ## Run

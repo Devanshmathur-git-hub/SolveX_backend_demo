@@ -2,6 +2,7 @@ const jwt = require('jsonwebtoken');
 const User = require('../models/user.model');
 const AppError = require('../utils/appError');
 
+
 function isValidEmail(email) {
   // Pragmatic RFC 5322-lite check; let your product’s requirements drive stricter rules if needed.
   return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(String(email || '').trim());
